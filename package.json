@@ -1,0 +1,25 @@
+{
+  "name": "opifex-port-killer",
+  "version": "1.0.0",
+  "description": "OPİFEX PORT KILLER - Açık portları listeleyen ve tek tuşla kapatan mor temalı CLI",
+  "main": "opifex_port_killer.js",
+  "bin": {
+    "opifex-port-killer": "./opifex_port_killer.js"
+  },
+  "scripts": {
+    "start": "node opifex_port_killer.js"
+  },
+  "keywords": [
+    "port",
+    "kill-port",
+    "cli",
+    "windows",
+    "nodejs",
+    "devtools",
+    "opifex"
+  ],
+  "author": "jalixreal",
+  "homepage": "https://opifex.com.tr/",
+  "license": "MIT",
+  "type": "commonjs"
+}
