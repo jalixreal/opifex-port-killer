@@ -16,7 +16,7 @@
 ## Önizleme
 
 <div align="center">
-  <img src="preview.svg" alt="OPİFEX PORT KILLER Terminal Önizleme" width="100%" />
+  <img src="preview.svg?v=2" alt="OPİFEX PORT KILLER Terminal Önizleme" width="100%" />
 </div>
 
 ## Özellikler
